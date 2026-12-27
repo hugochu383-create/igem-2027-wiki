@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 748 216" fill-rule="evenodd">
+ <defs>
+  <linearGradient id="pine" x2="0" y2="1"><stop stop-color="#198577"/><stop offset="1" stop-color="#075747"/></linearGradient>
+  <linearGradient id="honey" x2="0" y2="1"><stop stop-color="#ffdb41"/><stop offset="1" stop-color="#ffa319"/></linearGradient>
+  <path id="L" d="M10 103Q9 62 12 22Q14 1 36 2Q59 2 57 25L51 102Q67 99 91 99Q111 99 110 119Q109 138 90 139L34 143Q11 144 10 125Z"/>
+  <path id="i" d="M4 62Q5 43 25 43Q46 43 46 63L45 122Q44 141 25 141Q3 141 4 122Z"/>
+  <path id="drop" d="M24 -13C19 -8 3 7 3 17C2 42 46 44 46 18C46 8 35 -7 30 -12Q27 -16 24 -13Z"/>
+  <g id="left">
+    <use href="#L" transform="translate(12 42) rotate(-7 40 100)"/>
+    <use href="#i" transform="translate(130 33) rotate(-3 25 90)"/>
+    <path d="M185 89Q182 62 206 62Q217 62 224 70C257 44 306 67 303 115C302 151 271 177 232 162L233 179Q233 201 212 201Q191 202 191 181ZM229 116C230 142 266 138 263 112C261 88 227 91 229 116Z"/>
+    <use href="#i" transform="translate(307 20) rotate(3 25 90)"/>
+  </g>
+  <g id="right">
+    <use href="#L" transform="translate(358 16) rotate(2 40 100)"/>
+    <path d="M587 88L584 144Q584 168 565 168Q551 168 545 157C507 180 470 154 471 116C472 70 513 48 549 71C558 56 589 60 587 88ZM545 115C546 89 511 89 511 114C509 139 544 144 545 115Z" transform="translate(0 -1)"/>
+    <path d="M595 91Q597 69 618 71Q631 72 634 83C669 57 711 74 708 116L705 158Q704 178 683 176Q662 175 664 155L666 121C668 101 638 102 637 123L634 154Q633 173 612 171Q591 169 592 150Z"/>
+    <path d="M789 89L792 56Q795 36 815 39Q836 42 833 62L821 172Q819 191 800 189Q786 188 782 177C743 198 707 169 713 129C717 95 747 69 789 89ZM785 138C788 112 754 109 751 134C748 159 782 164 785 138Z"/>
+  </g>
+  <g id="dots"><use href="#drop" transform="translate(125 31) rotate(-7 25 20)"/><use href="#drop" transform="translate(310 19) rotate(9 25 20)"/></g>
+  <g id="full"><use href="#left"/><use href="#right"/><use href="#dots"/></g>
+ </defs>
+ <g transform="translate(6 9) scale(.867 .93)" stroke-linejoin="round">
+  <use href="#full" transform="translate(0 7)" fill="#115948" stroke="#115948" stroke-width="22"/>
+  <use href="#full" fill="#fffadb" stroke="#fffbe4" stroke-width="21"/>
+  <use href="#left" fill="url(#pine)"/>
+  <use href="#right" fill="url(#honey)" stroke="#e48812" stroke-width="2.8"/>
+  <use href="#dots" fill="url(#honey)" stroke="#ee9612" stroke-width="2.5"/>
+  <path d="M30 90l-2-19q0-14 10-15m164 32q0-11 9-12m-67 30v-9m177-8v-8" stroke="#65bc99" stroke-width="6" fill="none" stroke-linecap="round"/>
+  <path d="M140 49q-1-5 6-11m177-3q1-6 7-10m52 39l1-20q0-14 11-15m98 70q6-14 24-18m92 18q0-13 10-14m182 2l3-22q1-13 10-13" stroke="#fff29b" stroke-width="6" fill="none" stroke-linecap="round"/>
+ </g>
+</svg>

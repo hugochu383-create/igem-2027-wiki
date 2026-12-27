@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>LipiLand · iGEM 2027</title>
+<link rel="icon" href="sprout.svg">
+<link rel="preload" as="image" href="meadow.webp">
+<link rel="stylesheet" href="style.css">
+<script defer src="pages.js"></script>
+<script defer src="wiki.js"></script>
+</head>
+<body>
+<svg xmlns="http://www.w3.org/2000/svg" class="symbols" aria-hidden="true">
+ <symbol id="arrow" viewBox="0 0 24 24"><path d="M3 12h17m-7-7 7 7-7 7"/></symbol>
+ <symbol id="chev" viewBox="0 0 24 24"><path d="m5 9 7 7 7-7"/></symbol>
+ <symbol id="globe" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9.7"/><ellipse cx="12" cy="12" rx="4" ry="9.7"/><path d="M2 12h20"/></symbol>
+ <symbol id="lens" viewBox="0 0 24 24"><circle cx="10" cy="10" r="7.3"/><path d="m15.5 15.5 6 6"/></symbol>
+ <symbol id="close" viewBox="0 0 24 24"><path d="M5 5l14 14M5 19 19 5"/></symbol>
+ <symbol id="menu" viewBox="0 0 24 24"><path d="M2 5h20M2 12h20M2 19h20"/></symbol>
+ <symbol id="twig" viewBox="0 0 55 28"><path fill="currentColor" stroke="none" d="M52 21Q38 22 28 18Q13 22 6 16Q15 12 25 16Q20 13 17 10Q5 11 1 1Q15 0 19 9L28 15Q23 8 25 2Q33 6 32 16L41 19Q36 15 38 9Q45 11 45 20L53 19ZM40 21Q36 30 23 27Q29 20 40 21Z"/></symbol>
+ <symbol id="book" viewBox="0 0 48 48"><path fill="#fff" d="M4 9q12-4 20 4 8-8 20-4v30q-13-4-20 2-8-6-20-2Z"/><path d="M24 13v28M10 17l8 1m-8 6 8 1m12-6 8-2m-8 9 8-2"/></symbol>
+ <symbol id="flask" viewBox="0 0 48 48"><path fill="#fff" d="M17 4h14v5h-2v10l13 20q2 5-6 5H11q-7 0-5-5l13-20V9h-2Z"/><path fill="#ffcc44" d="M14 27q8-5 20 0l8 12q2 5-6 5H11q-7 0-5-5Z"/><path d="M19 9h10m-9 25h1m8 3h1"/></symbol>
+ <symbol id="screen" viewBox="0 0 48 48"><rect x="3" y="6" width="42" height="30" rx="4" fill="white"/><path d="m16 16-5 5 5 5m16-10 5 5-5 5M26 14l-4 14m2 8v6m-9 0h18"/></symbol>
+ <symbol id="heart" viewBox="0 0 48 48"><path fill="#fff" d="M24 41Q3 25 3 16C3 3 19 2 24 13 31 2 45 4 45 16Q45 25 24 41Z"/><path d="M10 16q1-4 5-4"/></symbol>
+ <symbol id="people" viewBox="0 0 48 48"><circle fill="#fff" cx="15" cy="15" r="8"/><circle fill="#fff" cx="34" cy="17" r="6"/><path fill="#fff" d="M22 39q0-13 12-13t12 13Z"/><path fill="#fff" d="M2 41q0-15 14-15t14 15Z"/></symbol>
+</svg>
+<a class="skip" href="#explore" data-text="Skip to index|跳转到目录"></a>
+<header>
+ <a class="brand" href="#home"><img src="sprout.svg" alt="">LipiLand</a>
+ <nav id="nav"></nav>
+ <div class="tools">
+  <button id="search" aria-haspopup="dialog"><svg><use href="#lens"/></svg></button>
+  <button id="language"><svg><use href="#globe"/></svg><span>中文</span></button>
+  <button id="toggle" aria-expanded="false" aria-controls="nav"><svg><use href="#menu"/></svg></button>
+ </div>
+</header>
+<main>
+ <section id="home">
+  <div class="landscape"></div>
+  <div class="sparkles" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i></div>
+  <div class="hero">
+   <div class="season"><svg><use href="#twig"/></svg>iGEM 2027<svg><use href="#twig"/></svg></div>
+   <h1><img src="wordmark.svg" alt="LipiLand"></h1>
+   <p data-text="Biomanufacturing of Functional Fatty Acids|功能脂肪酸生物制造"></p>
+   <a class="cta" href="#explore"><span data-text="Explore the Wiki|探索项目"></span><svg><use href="#arrow"/></svg></a>
+  </div>
+ </section>
+ <section id="explore" tabindex="-1">
+  <div class="season"><svg><use href="#twig"/></svg>LipiLand<svg><use href="#twig"/></svg></div>
+  <h2 data-text="Wiki Index|项目目录"></h2>
+  <div id="chapters"></div>
+ </section>
+ <section id="reader" hidden tabindex="-1"></section>
+</main>
+<footer><a href="#home"><img src="sprout.svg" alt="">LipiLand · iGEM 2027</a><a href="#explore" data-text="Wiki Index|项目目录"></a></footer>
+<dialog aria-labelledby="search-title">
+ <form method="dialog"><h2 id="search-title" data-text="Search the Wiki|搜索页面"></h2><button id="dismiss"><svg><use href="#close"/></svg></button></form>
+ <input id="query" type="search" autocomplete="off" autofocus aria-labelledby="search-title">
+ <div id="matches"></div>
+</dialog>
+</body>
+</html>
