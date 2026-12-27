@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#84e2eb">
+<title>LipiQuest · iGEM 2027</title>
+<link rel="icon" href="mark.svg">
+<link rel="preload" as="image" href="valley.webp">
+<link rel="stylesheet" href="style.css">
+<script src="content.js" defer></script>
+<script src="wiki.js" defer></script>
+</head>
+<body>
+<svg class="icons" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+<symbol id="down" viewBox="0 0 24 24"><path d="m6 9 6 6 6-6"/></symbol>
+<symbol id="arrow" viewBox="0 0 24 24"><path d="M4 12h16m-7-7 7 7-7 7"/></symbol>
+<symbol id="search" viewBox="0 0 24 24"><circle cx="10" cy="10" r="7"/><path d="m16 16 5 5"/></symbol>
+<symbol id="close" viewBox="0 0 24 24"><path d="M5 5l14 14M5 19 19 5"/></symbol>
+<symbol id="menu" viewBox="0 0 24 24"><path d="M3 6h18M3 12h18M3 18h18"/></symbol>
+<symbol id="pause" viewBox="0 0 24 24"><path d="M8 6v12m8-12v12" stroke-width="4"/></symbol>
+<symbol id="play" viewBox="0 0 24 24"><path d="M6 4v16l13-8Z" fill="currentColor"/></symbol>
+<symbol id="project" viewBox="0 0 24 24"><path d="M12 6Q8 3 2 5v15q5-2 10 1 5-3 10-1V5q-6-2-10 1v15M5 9l3 .4m8 0 3-.4"/></symbol>
+<symbol id="lab" viewBox="0 0 24 24"><path d="M8 2h8m-6 0v7l-7 11q0 2 2 2h14q2 0 2-2L14 9V2M7 14q2-1 5 0t5 0"/></symbol>
+<symbol id="dry" viewBox="0 0 24 24"><rect x="2" y="3" width="20" height="14" rx="3"/><path d="M12 17v4m-5 0h10M6 12l4-4 3 3 4-4"/></symbol>
+<symbol id="hp" viewBox="0 0 24 24"><path d="M12 21C-9 8 8-2 12 7c4-9 21 1 0 14Z"/></symbol>
+<symbol id="team" viewBox="0 0 24 24"><circle cx="9" cy="8" r="4"/><path d="M2 20c0-9 14-9 14 0m0-16c5 0 5 8 0 8m2 3q4 1 4 5"/></symbol>
+</svg>
+<header>
+<a class="brand" href="#home"><img src="mark.svg" alt="">LipiQuest</a>
+<nav id="nav"></nav>
+<div class="actions">
+<button id="find"><svg><use href="#search"/></svg></button>
+<button id="language">中文</button>
+<button id="burger" aria-expanded="false" aria-controls="nav"><svg><use href="#menu"/></svg></button>
+</div>
+</header>
+<main id="home">
+<section class="cover">
+<div class="sky"></div><div id="lights" aria-hidden="true"></div>
+<div class="title">
+<div class="season"><i></i>iGEM 2027<i></i></div>
+<h1><img src="wordmark.svg" alt="LipiQuest"></h1>
+<p id="topic"></p>
+<a class="cta" href="#guide"><span></span><svg><use href="#arrow"/></svg></a>
+</div>
+<button id="motion"></button>
+</section>
+<section id="guide"><div class="season"><i></i>LipiQuest<i></i></div><h2></h2><div id="directory"></div></section>
+</main>
+<main id="reader" hidden></main>
+<footer><a class="brand" href="#home"><img src="mark.svg" alt="">LipiQuest</a><span>iGEM 2027</span><a id="source" href="https://github.com/hugochu383-create/igem-2027-wiki">GitHub ↗</a></footer>
+<dialog id="finder" aria-labelledby="search-title">
+<form method="dialog"><label id="search-title" for="query"></label><button><svg><use href="#close"/></svg></button></form>
+<input type="search" id="query" autocomplete="off" autofocus><div id="matches"></div>
+</dialog>
+</body>
+</html>
